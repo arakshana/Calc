@@ -133,7 +133,7 @@ button:hover {
 ```
 
 ## OUTPUT:
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/15bf0287-ab8f-4c28-9c2a-5f8d7e4e3589" />
+
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
